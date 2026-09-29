@@ -1,0 +1,248 @@
+Copyright (2026) Databricks, Inc.
+
+
+This Software includes software developed at Databricks (https://www.databricks.com/) and its use is subject to the included LICENSE file.
+
+
+________________
+
+
+
+
+Dependencies are grouped below by license. The full text of each license is available via the link in the section header.
+
+
+________________
+
+
+MIT License
+This Software contains code from the following open source projects, licensed under the MIT license (https://opensource.org/licenses/MIT).
+
+
+Package: next
+Version: 15.5.11
+Project URL: https://github.com/vercel/next.js
+Copyright: Vercel, Inc.
+
+
+Package: react
+Version: ^19.2.1
+Project URL: https://github.com/facebook/react
+Copyright: Meta Platforms, Inc. and affiliates
+
+
+Package: react-dom
+Version: ^19.2.1
+Project URL: https://github.com/facebook/react
+Copyright: Meta Platforms, Inc. and affiliates
+
+
+Package: server-only
+Version: ^0.0.1
+Project URL: https://github.com/facebook/react
+Copyright: Meta Platforms, Inc. and affiliates
+
+
+Package: better-auth
+Version: ^1.7.4
+Project URL: https://github.com/better-auth/better-auth
+Copyright: Better Auth authors and contributors
+
+
+Package: jose
+Version: ^6.1.0
+Project URL: https://github.com/panva/jose
+Copyright: Filip Skokan and contributors
+
+
+Package: clsx
+Version: ^2.1.1
+Project URL: https://github.com/lukeed/clsx
+Copyright: Luke Edwards and contributors
+
+
+Package: tailwind-merge
+Version: ^3.3.1
+Project URL: https://github.com/dcastil/tailwind-merge
+Copyright: Dany Castillo and contributors
+
+
+Package: tailwindcss
+Version: ^4
+Project URL: https://github.com/tailwindlabs/tailwindcss
+Copyright: Tailwind Labs, Inc.
+
+
+Package: @tailwindcss/postcss
+Version: ^4
+Project URL: https://github.com/tailwindlabs/tailwindcss
+Copyright: Tailwind Labs, Inc.
+
+
+Package: tw-animate-css
+Version: ^1.4.0
+Project URL: https://github.com/Wombosvideo/tw-animate-css
+Copyright: tw-animate-css authors and contributors
+
+
+Package: @radix-ui/react-label
+Version: ^2.1.7
+Project URL: https://github.com/radix-ui/primitives
+Copyright: WorkOS and Radix UI contributors
+
+
+Package: @radix-ui/react-slot
+Version: ^1.2.3
+Project URL: https://github.com/radix-ui/primitives
+Copyright: WorkOS and Radix UI contributors
+
+
+Package: drizzle-kit
+Version: ^0.31.5
+Project URL: https://github.com/drizzle-team/drizzle-orm
+Copyright: Drizzle Team and contributors
+
+
+Package: eslint
+Version: ^9
+Project URL: https://github.com/eslint/eslint
+Copyright: OpenJS Foundation and ESLint contributors
+
+
+Package: eslint-config-next
+Version: 15.5.4
+Project URL: https://github.com/vercel/next.js
+Copyright: Vercel, Inc.
+
+
+Package: @eslint/eslintrc
+Version: ^3
+Project URL: https://github.com/eslint/eslintrc
+Copyright: OpenJS Foundation and ESLint contributors
+
+
+Package: tsx
+Version: ^4.20.0
+Project URL: https://github.com/privatenumber/tsx
+Copyright: Hiroki Osame and contributors
+
+
+Package: @types/node
+Version: ^20
+Project URL: https://github.com/DefinitelyTyped/DefinitelyTyped
+Copyright: DefinitelyTyped contributors
+
+
+Package: @types/react
+Version: ^19
+Project URL: https://github.com/DefinitelyTyped/DefinitelyTyped
+Copyright: DefinitelyTyped contributors
+
+
+Package: @types/react-dom
+Version: ^19
+Project URL: https://github.com/DefinitelyTyped/DefinitelyTyped
+Copyright: DefinitelyTyped contributors
+
+
+________________
+
+
+Apache License 2.0
+This Software contains code from the following open source projects, licensed under the Apache 2.0 license (https://www.apache.org/licenses/LICENSE-2.0)
+
+
+Package: @databricks/sdk-core
+Version: ^0.51.0
+Project URL: https://github.com/databricks/sdk-js
+Copyright: Databricks, Inc.
+
+
+Package: @databricks/sdk-auth
+Version: ^0.51.0
+Project URL: https://github.com/databricks/sdk-js
+Copyright: Databricks, Inc.
+
+
+Package: @databricks/sdk-options
+Version: ^0.51.0
+Project URL: https://github.com/databricks/sdk-js
+Copyright: Databricks, Inc.
+
+
+Package: @databricks/sdk-postgres
+Version: ^0.52.0
+Project URL: https://github.com/databricks/sdk-js
+Copyright: Databricks, Inc.
+
+
+Package: @databricks/sdk-statementexecution
+Version: ^0.52.0
+Project URL: https://github.com/databricks/sdk-js
+Copyright: Databricks, Inc.
+
+
+Package: @vercel/oidc
+Version: ^3.8.7
+Project URL: https://github.com/vercel/vercel
+Copyright: Vercel, Inc.
+
+
+Package: drizzle-orm
+Version: ^0.44.6
+Project URL: https://github.com/drizzle-team/drizzle-orm
+Copyright: Drizzle Team and contributors
+
+
+Package: class-variance-authority
+Version: ^0.7.1
+Project URL: https://github.com/joe-bell/cva
+Copyright: Joe Bell and contributors
+
+
+Package: typescript
+Version: ^5
+Project URL: https://github.com/microsoft/TypeScript
+Copyright: Microsoft Corporation
+
+
+________________
+
+
+BSD 2-Clause License
+This Software contains code from the following open source projects, licensed under the BSD 2-Clause license (https://opensource.org/licenses/BSD-2-Clause)
+
+
+Package: dotenv
+Version: ^17.2.3
+Project URL: https://github.com/motdotla/dotenv
+Copyright: dotenv authors and contributors
+
+
+________________
+
+
+ISC License
+This Software contains code from the following open source projects, licensed under the ISC license (https://opensource.org/licenses/ISC)
+
+
+Package: lucide-react
+Version: ^0.545.0
+Project URL: https://github.com/lucide-icons/lucide
+Copyright: Lucide contributors
+
+
+________________
+
+
+The Unlicense
+This Software contains code from the following open source projects, released into the public domain under the Unlicense (https://unlicense.org/)
+
+
+Package: postgres
+Version: ^3.4.7
+Project URL: https://github.com/porsager/postgres
+Copyright: Rasmus Porsager and contributors
+
+
+________________

@@ -1,0 +1,15 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is gitignored (secrets).
+
+# --- Account + existing workspace (user-supplied) ---
+databricks_account_id     = "00000000-0000-0000-0000-000000000000"
+databricks_workspace_host = "https://<ws>.cloud.databricks.com"
+databricks_workspace_id   = 1234567890123456
+
+# --- Vercel OIDC (must match docs/end-to-end-flow.md) ---
+vercel_team    = "<your-team-slug>"
+vercel_project = "firefly-mini-auth"
+vercel_environments = ["development"]
+
+# --- Optional overrides (defaults shown in variables.tf) ---
+# catalog_name          = "pwaf_dev"
+# lakebase_project_name = "firefly-mini-auth"
