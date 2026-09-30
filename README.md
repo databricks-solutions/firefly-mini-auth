@@ -69,6 +69,7 @@ databricks auth login --host https://databricks_workspace_host.cloud.databricks.
 vercel login                  # authenticates the CLI against your account
 cd mini-auth
 vercel link                   # creates .vercel/ and associates this dir with a project
+vercel env pull .env.oidc
 ```
 
 `vercel link` offers to create a new project. Point it at the existing firefly-mini-auth project.
